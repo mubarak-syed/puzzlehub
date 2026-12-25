@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy Policy — All Puzzle</title>
+<meta name="description" content="Privacy Policy for All Puzzle, the free puzzle games app for Android (com.mubarak.puzzle).">
+<style>
+  :root {
+    --bg: #F7F7F5;
+    --surface: #FFFFFF;
+    --text: #14161A;
+    --muted: #5B6068;
+    --accent: #1F4BD8;
+    --accent-soft: #E8EDFB;
+    --border: #D8D9D5;
+    --radius: 6px;
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1115;
+      --surface: #171A20;
+      --text: #F2F3F5;
+      --muted: #A4A9B3;
+      --accent: #8AA6FF;
+      --accent-soft: #1C2647;
+      --border: #2A2E36;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: var(--space-7) var(--space-5) var(--space-8);
+  }
+  header.doc {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: var(--space-5);
+    margin-bottom: var(--space-6);
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text);
+    margin: 0 0 var(--space-4);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: var(--accent);
+    flex: 0 0 10px;
+  }
+  h1 {
+    font-size: clamp(32px, 6vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+    margin: 0 0 var(--space-3);
+    text-wrap: balance;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+  }
+  .meta strong { color: var(--text); font-weight: 600; }
+  .lead {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 var(--space-6);
+    max-width: 68ch;
+  }
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: var(--space-5);
+    margin: 0 0 var(--space-7);
+  }
+  nav.toc h2 {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 var(--space-3);
+    font-weight: 600;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding-left: 1.4em;
+    columns: 2;
+    column-gap: var(--space-6);
+  }
+  nav.toc li { break-inside: avoid; margin: 0 0 var(--space-1); }
+  nav.toc a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
+  nav.toc a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  section {
+    margin: 0 0 var(--space-7);
+    scroll-margin-top: var(--space-5);
+  }
+  h2 {
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    margin: 0 0 var(--space-3);
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-3);
+  }
+  h2 .num {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    flex: 0 0 auto;
+  }
+  h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: var(--space-5) 0 var(--space-2);
+  }
+  p { margin: 0 0 var(--space-4); max-width: 68ch; }
+  ul, ol { margin: 0 0 var(--space-4); padding-left: 1.4em; max-width: 68ch; }
+  li { margin: 0 0 var(--space-2); }
+  li::marker { color: var(--muted); }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: var(--space-5);
+    margin: 0 0 var(--space-5);
+  }
+  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+  .card h3 { margin-top: 0; }
+  .facts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--space-3);
+  }
+  .facts li {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: var(--space-3);
+    margin: 0;
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--border);
+  }
+  .facts li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .facts .k {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding-top: 2px;
+  }
+  .note {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+    padding: var(--space-3) var(--space-4);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    margin: 0 0 var(--space-4);
+  }
+  .note p:last-child { margin-bottom: 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: var(--accent-soft);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  footer.doc {
+    border-top: 1px solid var(--border);
+    padding-top: var(--space-5);
+    margin-top: var(--space-8);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer.doc p { margin: 0 0 var(--space-2); }
+  .top { display: inline-block; margin-top: var(--space-4); font-size: 14px; }
+  @media (max-width: 560px) {
+    .wrap { padding: var(--space-6) var(--space-4) var(--space-7); }
+    nav.toc ol { columns: 1; }
+    .facts li { grid-template-columns: 1fr; gap: var(--space-1); }
+    h2 { font-size: 21px; gap: var(--space-2); }
+  }
+  @media print {
+    :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --accent: #000; --accent-soft: #f2f2f2; --border: #bbb; }
+    body { font-size: 11pt; }
+    .wrap { max-width: none; padding: 0; }
+    nav.toc, .top { display: none; }
+    section { margin-bottom: 18pt; }
+    h2, h3 { break-after: avoid; }
+    .card, .note { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="doc">
+    <p class="eyebrow">All Puzzle · Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>Effective date:</strong> December 25, 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> December 25, 2026</p>
+  </header>
+
+  <p class="lead">All Puzzle is a free puzzle game for Android. This policy explains what information is processed when you use the app, why, and what choices you have. In short: we do not ask you to create an account, and your game progress stays on your device. The app shows ads through Google AdMob, and Google processes advertising data as described below.</p>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#who-we-are">Who we are</a></li>
+      <li><a href="#what-we-collect">What we do and do not collect</a></li>
+      <li><a href="#on-device">Data stored on your device</a></li>
+      <li><a href="#ads">Advertising and Google AdMob</a></li>
+      <li><a href="#choices">Your choices and consent</a></li>
+      <li><a href="#sharing">How information is shared</a></li>
+      <li><a href="#retention">Retention and security</a></li>
+      <li><a href="#children">Children&rsquo;s privacy</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#transfers">International processing</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="who-we-are">
+    <h2><span class="num">01</span>Who we are</h2>
+    <p>All Puzzle (the &ldquo;App&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo; or &ldquo;our&rdquo;) is a puzzle games application published on Google Play by Mubarak Syed, an individual developer (the &ldquo;Developer&rdquo;). The App is distributed under the package name <code>com.mubarak.puzzle</code>.</p>
+    <div class="card">
+      <ul class="facts">
+        <li><span class="k">App</span><span>All Puzzle — 304 brain games</span></li>
+        <li><span class="k">Platform</span><span>Android (Google Play)</span></li>
+        <li><span class="k">Package name</span><span><code>com.mubarak.puzzle</code></span></li>
+        <li><span class="k">Developer</span><span>Mubarak Syed</span></li>
+        <li><span class="k">Contact</span><span><a href="mailto:ai6.syed@gmail.com">ai6.syed@gmail.com</a></span></li>
+      </ul>
+    </div>
+    <p>This policy applies to the App only. It does not cover any website, store page or other service operated by third parties, including Google Play.</p>
+  </section>
+
+  <section id="what-we-collect">
+    <h2><span class="num">02</span>What we do and do not collect</h2>
+    <p>The Developer does not operate any server that collects personal information from you. We do not ask you to sign in, and the App works without an account.</p>
+    <ul>
+      <li><strong>No account data.</strong> We do not collect your name, email address, phone number, postal address or contacts.</li>
+      <li><strong>No user content.</strong> The App does not access your photos, camera, microphone, files or precise location.</li>
+      <li><strong>No analytics or crash-reporting SDKs.</strong> The App does not include any third-party analytics, crash-reporting or advertising networks other than Google Mobile Ads (AdMob), which is described in section 04.</li>
+      <li><strong>Network access.</strong> The App requests the Android <code>INTERNET</code> permission solely to load and display ads and to show the Google Play rating prompt.</li>
+    </ul>
+    <p>Information processed by Google for advertising is described in section 04. We do not receive personal information from Google about individual users.</p>
+  </section>
+
+  <section id="on-device">
+    <h2><span class="num">03</span>Data stored on your device</h2>
+    <p>To let you pick up where you left off, the App saves the following information <strong>locally on your device</strong> using on-device storage (Hive). It is not uploaded to us or to any third party:</p>
+    <ul>
+      <li>Your progress: solved puzzles, XP, level, streaks, daily workout progress, favourites, statistics and achievements.</li>
+      <li>Your preferences: theme (light, dark or system), language, font option, Trial Mode, Keep Screen Awake and any other in-app setting.</li>
+    </ul>
+    <p>This information remains on your device until you clear the App&rsquo;s storage in Android Settings or uninstall the App. Because it is stored only on your device, we cannot access it, recover it or delete it for you.</p>
+  </section>
+
+  <section id="ads">
+    <h2><span class="num">04</span>Advertising and Google AdMob</h2>
+    <p>All Puzzle is free to play and supported by ads. The App uses the Google Mobile Ads SDK (AdMob), provided by Google LLC, to display banner, interstitial, app open, rewarded and native ads.</p>
+    <p>When ads are requested, Google and its advertising partners may automatically collect and process information such as:</p>
+    <ul>
+      <li><strong>Device identifiers</strong>, including the Android advertising ID (AD ID) and app set ID.</li>
+      <li><strong>IP address</strong>, which may be used to estimate your general (coarse) location.</li>
+      <li><strong>Ad and app interactions</strong>, such as which ads are shown, viewed or tapped, and game screens opened around ad displays.</li>
+      <li><strong>Device and app information</strong>, such as device model, operating system version, language, screen size and app version.</li>
+      <li><strong>Diagnostics and performance data</strong> used by the SDK to operate reliably and prevent fraud and abuse.</li>
+    </ul>
+    <p>This information is used to serve, measure and personalise ads (where you have consented), to cap how often ads are shown, to detect invalid traffic and fraud, and to improve Google&rsquo;s advertising services. Where required by law, personalised advertising is shown only after you give consent through the consent form described in section 05.</p>
+    <p>Google&rsquo;s handling of this information is governed by Google&rsquo;s own policies:</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a></li>
+      <li><a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer">How AdMob uses the advertising ID</a></li>
+    </ul>
+  </section>
+
+  <section id="choices">
+    <h2><span class="num">05</span>Your choices and consent</h2>
+    <p>You control how your advertising ID is used:</p>
+    <ul>
+      <li><strong>Consent form.</strong> In the European Economic Area, the United Kingdom, Switzerland and other regions where required, the App shows a Google consent form on first launch (using the User Messaging Platform) so you can choose whether your data may be used for personalised ads. You can change or withdraw your choice at any time by clearing the App&rsquo;s data in Android Settings, which resets the choice and the form is shown again on next launch.</li>
+      <li><strong>Reset or delete your advertising ID.</strong> Open Android <strong>Settings &rarr; Google &rarr; Ads</strong> (or <strong>Settings &rarr; Privacy &rarr; Ads</strong> on newer versions) to reset your advertising ID, delete it, or turn off ad personalisation.</li>
+      <li><strong>Opt out of personalised ads from Google.</strong> Visit <a href="https://myadcenter.google.com" rel="noopener noreferrer">Google My Ad Center</a> to manage the ads you see.</li>
+    </ul>
+    <p>Turning off personalised ads does not remove ads from the App; it means the ads you see are less relevant to you. Some ads may still be shown based on context and limited data permitted by law.</p>
+  </section>
+
+  <section id="sharing">
+    <h2><span class="num">06</span>How information is shared</h2>
+    <p>We do not sell your personal information. The App does not share your game progress or settings with anyone, because they never leave your device.</p>
+    <p>The only third party involved in processing data in connection with the App is Google, through the Google Mobile Ads SDK. Google processes the data described in section 04 as an independent controller or processor under its own privacy policy. Google may share it with advertising partners and service providers in accordance with that policy.</p>
+    <p>We may also disclose information if required to do so by law or in response to a valid legal request, or to protect the rights, property or safety of the Developer or users. Since the Developer holds no personal information about you, in practice we have nothing to disclose.</p>
+  </section>
+
+  <section id="retention">
+    <h2><span class="num">07</span>Retention and security</h2>
+    <p><strong>On your device.</strong> Your progress and preferences remain on your device until you clear the App&rsquo;s storage or uninstall the App. You can delete them at any time from Android Settings &rarr; Apps &rarr; All Puzzle &rarr; Storage &rarr; Clear storage.</p>
+    <p><strong>Advertising data.</strong> Data processed by Google for advertising is retained by Google according to its own retention policies, as described in the Google Privacy Policy. We do not store any of this data.</p>
+    <p><strong>Security.</strong> We take reasonable steps to keep the App free from unauthorised data collection, and the App stores your data only in its private app sandbox on your device. No method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="num">08</span>Children&rsquo;s privacy</h2>
+    <p>All Puzzle is a general-audience puzzle game and is not directed to children under 13 (or under 16 in the European Economic Area and the United Kingdom). We do not knowingly collect personal information from children. The App contains no account system and no user-generated content or chat.</p>
+    <p>If you are a parent or guardian and believe a child has used the App in a way that raises a privacy concern, please contact us at <a href="mailto:ai6.syed@gmail.com">ai6.syed@gmail.com</a> and we will take appropriate action.</p>
+  </section>
+
+  <section id="rights">
+    <h2><span class="num">09</span>Your rights</h2>
+    <p>Depending on where you live, you may have rights under the GDPR, UK GDPR, the California Consumer Privacy Act (as amended) or similar laws, including:</p>
+    <ul>
+      <li>the right to know what personal information is processed and why;</li>
+      <li>the right to access, correct or delete personal information;</li>
+      <li>the right to object to or restrict processing, including direct marketing and personalised advertising;</li>
+      <li>the right to data portability;</li>
+      <li>the right to withdraw consent at any time;</li>
+      <li>the right not to be discriminated against for exercising these rights.</li>
+    </ul>
+    <p>Because we do not collect personal information, we hold no personal data to provide or delete. Data processed for advertising is controlled by Google; you can exercise your choices as described in section 05, or contact Google using the details in its Privacy Policy. If you contact us, we will help where we can and respond within the time required by applicable law.</p>
+    <p>You also have the right to lodge a complaint with your local data protection authority.</p>
+  </section>
+
+  <section id="transfers">
+    <h2><span class="num">10</span>International processing</h2>
+    <p>The App is available worldwide. Google processes advertising data in countries other than your own, including the United States, using safeguards such as standard contractual clauses where required by law. Your on-device data never leaves your device.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">11</span>Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in the App, in advertising services or in applicable law. When we make changes, we will update the &ldquo;Last updated&rdquo; date at the top of this page. Significant changes will be highlighted in the App&rsquo;s release notes or on this page before they take effect. Your continued use of the App after an update means you accept the revised policy.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">12</span>Contact us</h2>
+    <div class="card">
+      <h3>Questions or requests</h3>
+      <p>If you have any questions about this Privacy Policy, your data or the App&rsquo;s ads, contact the Developer:</p>
+      <p><strong>Mubarak Syed</strong><br>Email: <a href="mailto:ai6.syed@gmail.com">ai6.syed@gmail.com</a></p>
+      <p>We aim to reply within 30 days.</p>
+    </div>
+  </section>
+
+  <footer class="doc">
+    <p>&copy; 2026 Mubarak Syed. All Puzzle — <code>com.mubarak.puzzle</code>.</p>
+    <p>This Privacy Policy applies to the All Puzzle Android application distributed on Google Play.</p>
+    <a class="top" href="#">Back to top &uarr;</a>
+  </footer>
+
+</div>
+</body>
+</html>
