@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chai Dash — Street Tea Runner</title>
+  <meta name="description" content="Dodge neon traffic, keep your chai hot, and unlock stylish tea carts! Three lanes. One hot kettle. Zero brakes." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f5;
+      --text: #111111;
+      --muted: #666666;
+      --border: #e5e5e0;
+      --accent: #d97706; /* warm chai amber */
+      --accent-hover: #b45309;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0f0f;
+        --surface: #171717;
+        --text: #f5f5f5;
+        --muted: #a3a3a3;
+        --border: #262626;
+        --accent: #f59e0b;
+        --accent-hover: #fbbf24;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 80px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2.25rem, 5vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .lead {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 560px;
+      margin-bottom: 36px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--text);
+      color: var(--bg);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.88;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text);
+    }
+
+    .download-note {
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    /* Clean Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 32px;
+    }
+
+    .item h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .item p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* Garage List */
+    .garage-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+    }
+
+    .cart-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .cart-card h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .cart-card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Features */
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .feature-list li {
+      font-size: 0.96rem;
+      color: var(--text);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .feature-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0 56px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">Chai Dash</a>
+      <nav class="nav-links">
+        <a href="#gameplay">Gameplay</a>
+        <a href="#garage">Garage</a>
+        <a href="privacy-policy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Android Arcade Runner &bull; v1.0.0</div>
+      <h1>Three lanes. One hot kettle. Zero brakes.</h1>
+      <p class="lead">
+        Chai Dash is a fast-paced street tea runner. Weave through traffic, keep your chai
+        piping hot, chain x5 delivery streaks, and unlock four custom tea carts.
+      </p>
+      <div class="actions">
+        <!-- Replace with your GitHub Release APK link -->
+        <a href="https://github.com/mubarak-syed/chaidash/releases/download/v1.0.0/chai-dash.apk" class="btn btn-primary" download>
+          Download APK (v1.0.0)
+        </a>
+        <a href="privacy-policy.html" class="btn btn-secondary">
+          Privacy Policy
+        </a>
+      </div>
+      <p class="download-note">
+        Free to play &bull; Ad-supported &bull; Android may ask you to allow installs from unknown sources.
+      </p>
+    </section>
+
+    <section id="gameplay">
+      <div class="section-label">Gameplay</div>
+      <div class="grid-3">
+        <div class="item">
+          <h3>Neon Street Traffic</h3>
+          <p>Swipe or tap to dodge auto-rickshaws, speeding scooters, city buses, potholes, and street cows.</p>
+        </div>
+        <div class="item">
+          <h3>Streak Multiplier</h3>
+          <p>Chain back-to-back chai deliveries to build up to a x5 multiplier and beat your high score.</p>
+        </div>
+        <div class="item">
+          <h3>Keep It Hot</h3>
+          <p>Grab glowing chai glasses and kettle refills before your heat runs out—or trigger a second-chance rescue.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="garage">
+      <div class="section-label">Chai Garage</div>
+      <div class="garage-grid">
+        <div class="cart-card">
+          <h3>Chai Classic</h3>
+          <p>Original kettle on wheels.</p>
+        </div>
+        <div class="cart-card">
+          <h3>Rani Rickshaw</h3>
+          <p>Royal pink and marigold.</p>
+        </div>
+        <div class="cart-card">
+          <h3>Mint Cruiser</h3>
+          <p>Ice-cool teal with neon trim.</p>
+        </div>
+        <div class="cart-card">
+          <h3>Royal Masala</h3>
+          <p>Velvet purple and gold leaf.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-label">Details</div>
+      <ul class="feature-list">
+        <li>Crisp one-handed swipe &amp; tap controls</li>
+        <li>Offline-friendly play with instant restarts</li>
+        <li>Synthesized arcade sound effects with quick mute toggle</li>
+        <li>No account, no login, no in-app purchases</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Chai Dash (<code>com.chaidash.app</code>)</div>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:ai6.syed@gmail.com">ai6.syed@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
